@@ -25,7 +25,7 @@
 </a>
 </p>
 
-<p align="center"><img src="/public/demo.gif" alt="github-profile-readme-generator gif" /></p>
+
 
 <p align="center">
     <a href="http://localhost:3000" target="blank">View Demo</a>
