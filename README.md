@@ -1,6 +1,5 @@
 <p align="center">
   <a href="http://localhost:3000">
-    <img alt="GitHub Profile Readme Generator" src="./src/images/mdg.png" width="60" />
   </a>
 </p>
 <h1 align="center">
