@@ -1,0 +1,166 @@
+<p align="center">
+  <a href="http://localhost:3000">
+    <img alt="GitHub Profile Readme Generator" src="./src/images/mdg.png" width="60" />
+  </a>
+</p>
+<h1 align="center">
+  GitHub Profile README Generator
+</h1>
+
+<p align="center">
+<a href="https://github.com/akshaykodela/github-profile-readme-generator/fork" target="blank">
+<img src="https://img.shields.io/github/forks/akshaykodela/github-profile-readme-generator?style=flat-square" alt="github-profile-readme-generator forks"/>
+</a>
+<a href="https://github.com/akshaykodela/github-profile-readme-generator/stargazers" target="blank">
+<img src="https://img.shields.io/github/stars/akshaykodela/github-profile-readme-generator?style=flat-square" alt="github-profile-readme-generator stars"/>
+</a>
+<a href="https://github.com/akshaykodela/github-profile-readme-generator/issues" target="blank">
+<img src="https://img.shields.io/github/issues/akshaykodela/github-profile-readme-generator?style=flat-square" alt="github-profile-readme-generator issues"/>
+</a>
+<a href="https://github.com/akshaykodela/github-profile-readme-generator/pulls" target="blank">
+<img src="https://img.shields.io/github/issues-pr/akshaykodela/github-profile-readme-generator?style=flat-square" alt="github-profile-readme-generator pull-requests"/>
+</a>
+<a href="https://discord.gg/HHMs7Eg" target="blank">
+<img src="https://img.shields.io/discord/735303195105951764?label=Join%20Community&logo=discord&style=flat-square" alt="join discord community of github profile readme generator"/>
+</a>
+</p>
+
+<p align="center"><img src="/public/demo.gif" alt="github-profile-readme-generator gif" /></p>
+
+<p align="center">
+    <a href="http://localhost:3000" target="blank">View Demo</a>
+    ·
+    <a href="https://github.com/akshaykodela/github-profile-readme-generator/issues/new/choose">Report Bug</a>
+    ·
+    <a href="https://github.com/akshaykodela/github-profile-readme-generator/issues/new/choose">Request Feature</a>
+</p>
+
+#### Tired of editing GitHub Profile README with new features?
+
+This tool provides an easy way to create a GitHub profile readme with the latest add-ons such as `visitors count`, `github stats`, etc.
+
+## 🚀 Demo
+
+Try the tool locally: `http://localhost:3000`
+
+## 🧐 Features
+
+Just fill in the details such as `Name`, `Tagline`, `Dev Platforms Username`, `Current Work`, `Portfolio`, `Blog`, etc. with a minimal UI.
+
+- **Uniform Dev Icons**
+
+- **Uniform Social Icons**
+
+- **Visitors Counter Badge**
+
+- **GitHub Profile Stats Card**
+
+- **GitHub Top Skills**
+
+- **GitHub Streak Stats**
+
+- **Dynamic Dev(.)to Blogs** (GitHub Action)
+
+- **Dynamic Medium Blogs** (GitHub Action)
+
+- **Dynamic Personal Blogs from RSS Feed** (GitHub Action)
+
+- **Wakatime Stats** [contribute](https://github.com/akshaykodela/github-profile-readme-generator/issues/115)
+
+- **Buy Me A Coffee button**
+
+Click on `Generate README` to get your README in `markdown`.
+You can preview the README too.
+
+## 🛠️ Installation Steps
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/akshaykodela/github-profile-readme-generator.git
+```
+
+2. Change the working directory
+
+```bash
+cd "/Users/akshaykodela/Documents/github-profile-readme-generator-main"
+```
+
+3. Install dependencies
+
+```bash
+npm install
+```
+
+4. Run the app
+
+```bash
+npm run dev
+```
+
+🌟 You are all set!
+
+## 🍰 Contributing
+
+Please contribute using [GitHub Flow](https://guides.github.com/introduction/flow). Create a branch, add commits, and [open a pull request](https://github.com/akshaykodela/github-profile-readme-generator/compare).
+
+Please read [`CONTRIBUTING`](CONTRIBUTING.md) for details on our [`CODE OF CONDUCT`](CODE_OF_CONDUCT.md), and the process for submitting pull requests to us.
+
+## 💻 Built with
+
+- [Next.js 15](https://nextjs.org/) - React framework with App Router
+- [TypeScript](https://www.typescriptlang.org/) - Type safety and better DX
+- [Tailwind CSS](https://tailwindcss.com/) - Utility-first CSS framework
+- [Framer Motion](https://www.framer.com/motion/) - Production-ready motion library
+- [Lucide React](https://lucide.dev/) - Beautiful & consistent icons
+- [React Hook Form](https://react-hook-form.com/) - Performant forms with easy validation
+
+## 🙇 Special Thanks
+
+- [Anurag Hazra](https://github.com/anuraghazra) for amazing [github-readme-stats](https://github.com/anuraghazra/github-readme-stats)
+- [Anton Komarev](https://github.com/antonkomarev) for super cool [github-profile-views-counter](https://github.com/antonkomarev/github-profile-views-counter)
+- [Gautam Krishna R](https://github.com/gautamkrishnar) for the awesome [blog post workflow](https://github.com/gautamkrishnar/blog-post-workflow)
+- [Jonah Lawrence](https://github.com/DenverCoder1) for the incredible [github-readme-streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats)
+- [Julien Monty](https://github.com/konpa) for super useful [devicon](https://github.com/konpa/devicon)
+- [Eliot Sanford](https://github.com/techieeliot) for adding hashnode as a blog input
+
+## 🙇 Sponsors
+
+- [Scott C Wilson](https://github.com/scottcwilson) donated the first-ever grant to this tool. A big thanks to him.
+- [Max Schmitt](https://github.com/mxschmitt) loved the tool and showed support with his donation. Thanks a lot.
+- [Aadit Kamat](https://github.com/aaditkamat) find the tool useful and showed support with his donation. A big thanks to him.
+- [Jean-Michel Fayard](https://github.com/jmfayard) used the generator to create his GitHub Profile README and he loved it. Thanks to him for showing support to the tool with the donation.
+
+## 🔒 Privacy & Analytics
+
+This tool includes privacy-friendly analytics to help improve the user experience:
+
+- **Google Analytics 4** with GDPR-compliant consent management
+- **IP anonymization** and privacy-first configuration
+- **Custom events** tracking for GitHub auto-fill, README generation, and exports
+- **Cookie consent banner** - users can opt-out anytime
+- **No personal data** collection - only anonymous usage patterns
+
+
+## 📄 Font Licensing
+
+This project uses the **Wotfard** font family:
+
+- **Font**: Wotfard Regular
+- **Usage**: This font is used under fair use for open source projects
+- **Source**: Downloaded from online typography resources
+- **Note**: If you're the font creator and have concerns about usage, please contact the repository owner.
+
+For commercial use of this project, please verify font licensing requirements.
+
+## 🌟 Star History
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=akshaykodela/github-profile-readme-generator&type=Date&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=akshaykodela/github-profile-readme-generator&type=Date" />
+  <img alt="GPRG Star History Chart" src="https://api.star-history.com/svg?repos=akshaykodela/github-profile-readme-generator&type=Date" />
+</picture>
+
+<hr>
+<p align="center">
+Developed with ❤️ in India 🇮🇳 
+</p>
